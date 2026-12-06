@@ -1,0 +1,7 @@
+-- Добавление трёх прочитанных книг в личную подборку
+INSERT INTO book_selection (book_id)
+VALUES
+    (13),
+    (7),
+    (26)
+ON CONFLICT (book_id) DO NOTHING;
